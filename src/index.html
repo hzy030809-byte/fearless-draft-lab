@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fearless Draft Lab — Macro Scouting &amp; BP Manager</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Fearless Draft Lab</h1>
+  <p>Macro scouting &amp; ban/pick manager for best-of series with Fearless Draft rules.
+     Demo data is synthetic (two switchable benchmark datasets) — see <code>docs/DATA.md</code>.</p>
+</header>
+
+<section class="panel" id="series-panel">
+  <h2>Series</h2>
+  <label>Game
+    <select id="game-number">
+      <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+  </label>
+  <label>Our side
+    <select id="our-side"><option value="blue">Blue</option><option value="red">Red</option></select>
+  </label>
+  <label>Next pick role
+    <select id="next-role">
+      <option value="">Any</option><option>TOP</option><option>JGL</option>
+      <option>MID</option><option>ADC</option><option>SUP</option>
+    </select>
+  </label>
+  <label>Dataset
+    <select id="dataset">
+      <option value="baseline">Synthetic benchmark A — early-aggression meta</option>
+      <option value="lateScaling">Synthetic benchmark B — late-scaling meta</option>
+    </select>
+  </label>
+  <button id="finish-game">Finish game → lock picks (Fearless)</button>
+  <button id="reset-series">Reset series</button>
+  <div id="locked-list" class="muted"></div>
+</section>
+
+<main class="grid">
+  <section class="panel">
+    <h2>Draft board</h2>
+    <div class="board">
+      <div><h3 class="blue">Blue picks</h3><ul id="blue-picks"></ul></div>
+      <div><h3 class="red">Red picks</h3><ul id="red-picks"></ul></div>
+      <div><h3>Bans</h3><ul id="bans"></ul></div>
+    </div>
+    <p id="turn-indicator" class="muted"></p>
+    <input id="champ-search" type="search" placeholder="Search champion…">
+    <div id="champ-grid"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Recommendations</h2>
+    <h3>Pick suggestions (explainable)</h3>
+    <ol id="pick-recs"></ol>
+    <h3>Ban suggestions (opponent comfort)</h3>
+    <ol id="ban-recs"></ol>
+    <button id="export-state">Export draft JSON</button>
+    <pre id="export-out" class="muted"></pre>
+  </section>
+
+  <section class="panel">
+    <h2>Opponent scouting</h2>
+    <div id="macro"></div>
+    <div id="players"></div>
+  </section>
+</main>
+
+<footer class="muted">
+  Unofficial fan-made coaching tool. Not affiliated with Riot Games or Cloud9.
+  Champion names are used nominatively as data labels; no game assets are included.
+</footer>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

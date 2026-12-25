@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Demo Server" type="PythonConfigurationType" factoryName="Python">
+    <module name="cloud9-jetbrains" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/server.py" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
