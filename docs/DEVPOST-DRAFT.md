@@ -52,7 +52,7 @@ Plug the engine into a real scouting feed (GRID optional); the scoring and
 constraint layers are feed-agnostic.
 
 ## Still missing before submit
-- [ ] Public repository URL — planned: https://github.com/hzy030809-byte/fearless-draft-lab (creation pending approval card, not yet created)
-- [ ] Live demo URL — planned GitHub Pages: https://hzy030809-byte.github.io/fearless-draft-lab/ (root index.html redirects to src/; enable Pages on main/root after repo creation, then verify 200)
+- [x] Public repository URL: https://github.com/hzy030809-byte/fearless-draft-lab (created and pushed 2026-12-25, 21 files on main)
+- [ ] Live demo URL — GitHub Pages: https://hzy030809-byte.github.io/fearless-draft-lab/ (root index.html redirects to src/; repo pushed 2026-12-25, Pages still needs enabling in Settings > Pages: main/root, then verify 200)
 - [x] 3-minute video recorded locally: video/fearless-draft-lab-demo.mp4 (157.9s, 1600x900, English TTS narration + burned subtitles; NOT uploaded to YouTube yet — upload after user review, then paste URL here)
 - [ ] Real JetBrains usage record (docs/JETBRAINS.md checklist)
