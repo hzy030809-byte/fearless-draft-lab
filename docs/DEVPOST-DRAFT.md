@@ -53,6 +53,6 @@ constraint layers are feed-agnostic.
 
 ## Still missing before submit
 - [x] Public repository URL: https://github.com/hzy030809-byte/fearless-draft-lab (created and pushed 2026-12-25, 21 files on main)
-- [ ] Live demo URL — GitHub Pages: https://hzy030809-byte.github.io/fearless-draft-lab/ (root index.html redirects to src/; repo pushed 2026-12-25, Pages still needs enabling in Settings > Pages: main/root, then verify 200)
-- [x] 3-minute video recorded locally: video/fearless-draft-lab-demo.mp4 (157.9s, 1600x900, English TTS narration + burned subtitles; NOT uploaded to YouTube yet — upload after user review, then paste URL here)
+- [x] Live demo URL — GitHub Pages: https://hzy030809-byte.github.io/fearless-draft-lab/ (enabled 2026-12-25, verified HTTP 200)
+- [x] 3-minute video: https://youtu.be/2WYZh9XFVd8 (public, 157.9s, 1600x900, English TTS narration + burned subtitles)
 - [ ] Real JetBrains usage record (docs/JETBRAINS.md checklist)
